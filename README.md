@@ -13,6 +13,17 @@ pnpm dev
 # or
 bun dev
 ```
+First, run the development server:
+
+```bash
+npm run test:watch
+# or
+yarn run test:watch
+# or
+pnpm test:watch
+# or
+bun test:watch
+```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
