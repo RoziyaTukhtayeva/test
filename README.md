@@ -13,7 +13,7 @@ pnpm dev
 # or
 bun dev
 ```
-First, run the development server:
+First, run testing:
 
 ```bash
 npm run test:watch
