@@ -11,7 +11,7 @@ import TFoot from "./TFoot";
 import style from "./Table.module.css";
 import { filterByStatus, sortByPrice } from "@/lib/utilities";
 
-const Table = ({ data, total }: { data: tBody[]; total: number }) => {
+const Table = ({ data }: { data: tBody[] }) => {
   const params = useSearchParams();
   const urlStatus = params.get("status") ?? "";
 
@@ -60,7 +60,9 @@ const Table = ({ data, total }: { data: tBody[]; total: number }) => {
     }
     return result;
   }, [priceSort, dateSort, setDateSort, statusFilter, sort, data]);
-
+  const total = filteredData.reduce((sum, item) => {
+    return sum + item.price * item.amount;
+  }, 0);
   return (
     <div className={style.body}>
       <h1>Orders </h1>

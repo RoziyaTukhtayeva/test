@@ -16,13 +16,11 @@ const Orders = () => {
   }, [])
  
 
-  const total = data.reduce((sum, item) => {
-    return sum + item.price * item.amount;
-  }, 0);
+
 
   return (
     <div>
-      <Table data={data} total={total} />
+      <Table data={data} />
     </div>
   );
 };
